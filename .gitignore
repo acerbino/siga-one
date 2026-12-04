@@ -1,0 +1,39 @@
+
+# ==== SIGA_SYNC_AUTO - generado por Subir_Github.bat ====
+# Entornos y artefactos regenerables
+venv/
+venv38/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+node_modules/
+.next/
+*.log
+# Credenciales - NUNCA se publican
+.env
+.env.*
+Credentials.json
+credentials.json
+client_secret*.json
+token.json
+*.key
+*.pem
+*.pfx
+# Archivos de configuracion con credenciales de base de datos.
+# OJO: van ANCLADOS con "/" a la raiz del proyecto. Un patron suelto (config.py)
+# excluiria ese nombre en CUALQUIER subcarpeta y se llevaria puesto, por ejemplo,
+# SIGA_WEB20\siga_updater\config.py, que es codigo y SI debe publicarse.
+# Cada proyecto agrega a mano las rutas anidadas que necesite (ej: /backend/config.py).
+/config.py
+/config.json
+/config.ini
+/settings_local.py
+/db_active.json
+# Respaldos de configuracion: los generan las herramientas al cambiar la clave
+# de la base y conservan la contrasena ANTERIOR en texto plano.
+*.bak
+# ==== fin SIGA_SYNC_AUTO ====
